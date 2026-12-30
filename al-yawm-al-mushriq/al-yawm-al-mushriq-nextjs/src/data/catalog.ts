@@ -12,7 +12,16 @@ export interface Product {
   variants: string[];
   desc: string;
   accent: string;
-  kind: "colors" | "bag" | "pens" | "notebooks" | "paper" | "sketch" | "markers" | "files" | "calc";
+  kind:
+    | "colors"
+    | "bag"
+    | "pens"
+    | "notebooks"
+    | "paper"
+    | "sketch"
+    | "markers"
+    | "files"
+    | "calc";
 }
 
 export interface Bundle {
@@ -149,11 +158,58 @@ export const PRODUCTS: Product[] = [
     reviewsCount: 53,
     price: 46.0,
     oldPrice: 58.0,
+    badge: "وصل حديثاً",
     tabs: ["new", "deals"],
     variants: ["180gsm", "224gsm"],
     desc: "مناسب للألوان المائية والرصاص والفحم مع مقاومة للتجعد.",
     accent: "#1D3E6B",
     kind: "sketch",
+  },
+  {
+    id: "staedtler-highlighters",
+    title: "أقلام تحديد فلوماستر ستيدلر (6 ألوان باستيل)",
+    brand: "ستيدلر",
+    category: "الأدوات المدرسية",
+    rating: "4.9",
+    reviewsCount: 77,
+    price: 34.0,
+    oldPrice: 42.0,
+    badge: "وصل حديثاً",
+    tabs: ["new", "online", "tags"],
+    variants: ["باستيل ناعم", "نيون كلاسيك"],
+    desc: "حبر لا يمر عبر الورق مع رأس مزدوج للتحديد الدقيق والمذاكرة.",
+    accent: "#D49B35",
+    kind: "markers",
+  },
+  {
+    id: "rotring-calc",
+    title: "آلة حاسبة علمية للطلاب والجامعات (570 وظيفة)",
+    brand: "روترينغ",
+    category: "الملحقات المكتبية",
+    rating: "4.8",
+    reviewsCount: 49,
+    price: 68.0,
+    oldPrice: 82.0,
+    badge: "عروض الأسبوع",
+    tabs: ["new", "deals", "bestseller"],
+    variants: ["أسود مطفي", "كحلي × ذهبي"],
+    desc: "شاشة متعددة الأسطر مناسبة للرياضيات والهندسة والاختبارات.",
+    accent: "#132A4A",
+    kind: "calc",
+  },
+  {
+    id: "roco-files-pack",
+    title: "مجموعة ملفات حفظ وتنظيم مكتبية A4 (12 ملف)",
+    brand: "روكو",
+    category: "الملحقات المكتبية",
+    rating: "4.7",
+    reviewsCount: 38,
+    price: 39.0,
+    tabs: ["online", "tags", "deals"],
+    variants: ["شفاف بألوان", "كحلي موحد"],
+    desc: "تنظيم مثالي للأوراق والعقود والواجبات المدرسية والجامعية.",
+    accent: "#1D3E6B",
+    kind: "files",
   },
 ];
 
@@ -173,5 +229,13 @@ export const BUNDLES: Bundle[] = [
     price: 105.0,
     oldPrice: 118.0,
     items: ["faber-36", "canson-a3"],
+  },
+  {
+    id: "bundle-exam",
+    title: "باقة الاختبارات والمذاكرة",
+    subtitle: "أقلام تحديد ستيدلر + آلة حاسبة علمية + دفاتر A4",
+    price: 135.0,
+    oldPrice: 156.0,
+    items: ["staedtler-highlighters", "rotring-calc", "notebooks-a4"],
   },
 ];
