@@ -202,17 +202,11 @@ export default function Storefront() {
             onClick={() => navigate("home")}
             className="flex items-center gap-3 text-right group"
           >
-            <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#132A4A] to-[#1D3E6B] border-2 border-[#D49B35] grid place-items-center shadow-md transition-transform group-hover:scale-105">
-              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                <circle cx="16" cy="16" r="6.5" fill="#F5C451" />
-                <path
-                  d="M16 3V7M16 25V29M3 16H7M25 16H29M6.8 6.8L9.6 9.6M22.4 22.4L25.2 25.2M25.2 6.8L22.4 9.6M9.6 22.4L6.8 25.2"
-                  stroke="#F5C451"
-                  strokeWidth="2.4"
-                  strokeLinecap="round"
-                />
-              </svg>
-            </div>
+            <img
+              src="/logo.jpeg"
+              alt={`شعار مكتبة ${STORE_INFO.name}`}
+              className="w-12 h-12 shrink-0 rounded-2xl object-contain bg-[#0D1E36] p-1 border-2 border-[#D49B35] shadow-md transition-transform group-hover:scale-105"
+            />
             <div>
               <div className="text-xl font-black leading-tight">{STORE_INFO.name}</div>
               <div className="text-[11.5px] font-bold text-[#5A6B82]">{STORE_INFO.subtitle}</div>
