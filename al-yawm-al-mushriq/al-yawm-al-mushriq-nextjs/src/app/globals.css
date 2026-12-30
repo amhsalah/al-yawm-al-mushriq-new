@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #132A4A;
+  --navy-dark: #0B192E;
+  --navy-soft: #1D3E6B;
+  --gold: #D49B35;
+  --gold-light: #F5C451;
+  --cream: #F7F6F2;
+  --border: #E2E6EC;
+}
+
+html,
+body {
+  background-color: var(--cream);
+  color: var(--navy);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.animate-pop-in {
+  animation: popIn 0.22s ease-out both;
+}
